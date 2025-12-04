@@ -1,0 +1,24 @@
+# Virtual env
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model / weights
+*.h5
+*.ckpt
+*.pb
+
+# OS
+.DS_Store
+Thumbs.db
